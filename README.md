@@ -245,7 +245,7 @@ Durante o estudo foram identificados mecanismos de proteção presentes em aplic
 
 **Dificuldade crítica observada (Falsos Positivos):** quando a resposta de falha do formulário (`Login failed`) não é interpretada corretamente pelo módulo HTTP do Medusa — por conta de redirecionamentos, cabeçalhos, estrutura HTML ou sessão —, a ferramenta pode **interpretar uma tentativa inválida como uma autenticação bem-sucedida**, gerando **falsos positivos**.
 
-> ℹ️ Não há evidências visuais comprovando autenticação bem-sucedida no cenário DVWA nas anotações originais; portanto, esse cenário é registrado destacando suas limitações técnicas.
+> ℹ️ Não consegui testar o cenário DVWA; portanto, esse cenário foi registrado destacando suas limitações técnicas.
 
 ---
 
