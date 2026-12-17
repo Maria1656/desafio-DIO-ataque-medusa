@@ -1,0 +1,34 @@
+# Sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editores e IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Arquivos temporários e logs
+*.tmp
+*.bak
+*.log
+
+# Arquivos de ambiente e credenciais sensíveis
+.env
+*.key
+*.pem
+
+# Wordlists extensas de terceiros (não versionar)
+rockyou.txt
+*.lst
+
+# Capturas de rede e imagens de máquinas virtuais
+*.pcap
+*.pcapng
+*.vdi
+*.vmdk
+*.ova
+*.ovf
+*.iso
